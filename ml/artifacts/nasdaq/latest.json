@@ -1,15 +1,15 @@
 {
   "symbol": "^IXIC",
   "key": "nasdaq",
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-30",
   "horizon_days": 1,
-  "last_close": 24049.54,
-  "prob_up": 0.5314,
+  "last_close": 24437.6,
+  "prob_up": 0.5303,
   "direction": "up",
-  "confidence": 0.0628,
-  "range_low": 23419.9,
-  "range_high": 24552.56,
+  "confidence": 0.0606,
+  "range_low": 23819.13,
+  "range_high": 24802.3,
   "range_coverage": 0.8,
-  "backtest_accuracy": 0.552,
-  "generated_at": "2026-11-27T16:57:45.715497+00:00"
+  "backtest_accuracy": 0.553,
+  "generated_at": "2026-11-30T19:40:10.948395+00:00"
 }
