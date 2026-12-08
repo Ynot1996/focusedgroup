@@ -1,94 +1,50 @@
 {
-  "updated_at": "2026-12-07T20:07:38.395900+00:00",
+  "updated_at": "2026-12-08T19:01:44.454245+00:00",
   "period": [
     "2016-02-09",
-    "2026-12-04"
+    "2026-12-07"
   ],
   "overall": {
-    "n": 10885,
+    "n": 10889,
     "hit_rate": 0.5422,
     "baseline": 0.5461,
-    "coverage": 0.7236
+    "coverage": 0.7237
   },
   "per_index": [
     {
       "key": "ftse",
       "label": "FTSE 100",
-      "n": 2731,
-      "hit_rate": 0.5394,
-      "baseline": 0.5364,
-      "coverage": 0.7547
+      "n": 2732,
+      "hit_rate": 0.5392,
+      "baseline": 0.5362,
+      "coverage": 0.7548
     },
     {
       "key": "sp500",
       "label": "S&P 500",
-      "n": 2718,
-      "hit_rate": 0.539,
-      "baseline": 0.5445,
-      "coverage": 0.7123
+      "n": 2719,
+      "hit_rate": 0.5392,
+      "baseline": 0.5447,
+      "coverage": 0.7124
     },
     {
       "key": "nasdaq",
       "label": "NASDAQ",
-      "n": 2718,
-      "hit_rate": 0.5541,
-      "baseline": 0.5589,
-      "coverage": 0.7049
+      "n": 2719,
+      "hit_rate": 0.5539,
+      "baseline": 0.559,
+      "coverage": 0.705
     },
     {
       "key": "dowjones",
       "label": "Dow Jones",
-      "n": 2718,
-      "hit_rate": 0.5364,
-      "baseline": 0.5445,
-      "coverage": 0.7222
+      "n": 2719,
+      "hit_rate": 0.5366,
+      "baseline": 0.5447,
+      "coverage": 0.7223
     }
   ],
   "recent": [
-    {
-      "date": "2026-11-27",
-      "prob_up": 0.5406,
-      "direction": "up",
-      "actual_up": false,
-      "correct": false,
-      "in_range": true,
-      "realized_ret": -0.0003,
-      "key": "ftse",
-      "label": "FTSE 100"
-    },
-    {
-      "date": "2026-11-27",
-      "prob_up": 0.4299,
-      "direction": "down",
-      "actual_up": true,
-      "correct": false,
-      "in_range": true,
-      "realized_ret": 0.0065,
-      "key": "sp500",
-      "label": "S&P 500"
-    },
-    {
-      "date": "2026-11-27",
-      "prob_up": 0.5517,
-      "direction": "up",
-      "actual_up": true,
-      "correct": true,
-      "in_range": true,
-      "realized_ret": 0.0145,
-      "key": "nasdaq",
-      "label": "NASDAQ"
-    },
-    {
-      "date": "2026-11-27",
-      "prob_up": 0.5337,
-      "direction": "up",
-      "actual_up": true,
-      "correct": true,
-      "in_range": true,
-      "realized_ret": 0.001,
-      "key": "dowjones",
-      "label": "Dow Jones"
-    },
     {
       "date": "2026-11-30",
       "prob_up": 0.531,
@@ -283,7 +239,7 @@
       "actual_up": false,
       "correct": false,
       "in_range": true,
-      "realized_ret": -0.0131,
+      "realized_ret": -0.0102,
       "key": "sp500",
       "label": "S&P 500"
     },
@@ -294,7 +250,7 @@
       "actual_up": false,
       "correct": false,
       "in_range": true,
-      "realized_ret": -0.0174,
+      "realized_ret": -0.0149,
       "key": "nasdaq",
       "label": "NASDAQ"
     },
@@ -305,7 +261,51 @@
       "actual_up": false,
       "correct": false,
       "in_range": true,
-      "realized_ret": -0.0079,
+      "realized_ret": -0.0067,
+      "key": "dowjones",
+      "label": "Dow Jones"
+    },
+    {
+      "date": "2026-12-07",
+      "prob_up": 0.5301,
+      "direction": "up",
+      "actual_up": false,
+      "correct": false,
+      "in_range": true,
+      "realized_ret": -0.0023,
+      "key": "ftse",
+      "label": "FTSE 100"
+    },
+    {
+      "date": "2026-12-07",
+      "prob_up": 0.55,
+      "direction": "up",
+      "actual_up": true,
+      "correct": true,
+      "in_range": true,
+      "realized_ret": 0.0036,
+      "key": "sp500",
+      "label": "S&P 500"
+    },
+    {
+      "date": "2026-12-07",
+      "prob_up": 0.4997,
+      "direction": "down",
+      "actual_up": true,
+      "correct": false,
+      "in_range": true,
+      "realized_ret": 0.0065,
+      "key": "nasdaq",
+      "label": "NASDAQ"
+    },
+    {
+      "date": "2026-12-07",
+      "prob_up": 0.5541,
+      "direction": "up",
+      "actual_up": true,
+      "correct": true,
+      "in_range": true,
+      "realized_ret": 0.0032,
       "key": "dowjones",
       "label": "Dow Jones"
     }

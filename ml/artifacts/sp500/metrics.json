@@ -1,43 +1,34 @@
 {
-  "n_predictions": 2718,
+  "n_predictions": 2719,
   "oos_period": [
     "2016-02-16",
-    "2026-12-04"
+    "2026-12-07"
   ],
   "direction": {
-    "accuracy": 0.539,
+    "accuracy": 0.5392,
     "served_model": "gbdt",
     "model_comparison": {
-      "gbdt": 0.539,
-      "logistic": 0.5405,
-      "extratrees": 0.546,
-      "ensemble": 0.5456
+      "gbdt": 0.5392,
+      "logistic": 0.5406,
+      "extratrees": 0.5462,
+      "ensemble": 0.5458
     },
-    "baseline_always_up": 0.5445,
-    "baseline_persistence": 0.4868,
-    "auc": 0.4922,
+    "baseline_always_up": 0.5447,
+    "baseline_persistence": 0.4866,
+    "auc": 0.4923,
     "brier": 0.25
   },
   "strategy_1d": {
-    "model_total_return": 2.5225,
-    "buy_hold_total_return": 2.7992,
-    "model_sharpe": 0.758,
-    "buy_hold_sharpe": 0.783
+    "model_total_return": 2.5454,
+    "buy_hold_total_return": 2.8239,
+    "model_sharpe": 0.762,
+    "buy_hold_sharpe": 0.786
   },
   "range": {
     "target_coverage": 0.8,
-    "actual_coverage": 0.7123
+    "actual_coverage": 0.7124
   },
   "recent_calls": [
-    {
-      "date": "2026-09-11",
-      "prob_up": 0.5518,
-      "direction": "up",
-      "actual_up": false,
-      "correct": false,
-      "in_range": true,
-      "realized_ret": -0.0048
-    },
     {
       "date": "2026-09-14",
       "prob_up": 0.579,
@@ -567,11 +558,20 @@
       "actual_up": false,
       "correct": false,
       "in_range": true,
-      "realized_ret": -0.0131
+      "realized_ret": -0.0102
+    },
+    {
+      "date": "2026-12-07",
+      "prob_up": 0.55,
+      "direction": "up",
+      "actual_up": true,
+      "correct": true,
+      "in_range": true,
+      "realized_ret": 0.0036
     }
   ],
   "symbol": "^GSPC",
   "key": "sp500",
   "horizon_days": 1,
-  "generated_at": "2026-12-07T20:01:43.454594+00:00"
+  "generated_at": "2026-12-08T18:55:36.507424+00:00"
 }

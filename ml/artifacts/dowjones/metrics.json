@@ -1,43 +1,34 @@
 {
-  "n_predictions": 2718,
+  "n_predictions": 2719,
   "oos_period": [
     "2016-02-16",
-    "2026-12-04"
+    "2026-12-07"
   ],
   "direction": {
-    "accuracy": 0.5364,
+    "accuracy": 0.5366,
     "served_model": "gbdt",
     "model_comparison": {
-      "gbdt": 0.5364,
-      "logistic": 0.5258,
-      "extratrees": 0.5434,
-      "ensemble": 0.5383
+      "gbdt": 0.5366,
+      "logistic": 0.5259,
+      "extratrees": 0.5436,
+      "ensemble": 0.5384
     },
-    "baseline_always_up": 0.5445,
-    "baseline_persistence": 0.5015,
-    "auc": 0.4908,
+    "baseline_always_up": 0.5447,
+    "baseline_persistence": 0.5013,
+    "auc": 0.4909,
     "brier": 0.2494
   },
   "strategy_1d": {
-    "model_total_return": 1.722,
-    "buy_hold_total_return": 2.1093,
-    "model_sharpe": 0.641,
-    "buy_hold_sharpe": 0.694
+    "model_total_return": 1.7339,
+    "buy_hold_total_return": 2.1229,
+    "model_sharpe": 0.643,
+    "buy_hold_sharpe": 0.696
   },
   "range": {
     "target_coverage": 0.8,
-    "actual_coverage": 0.7222
+    "actual_coverage": 0.7223
   },
   "recent_calls": [
-    {
-      "date": "2026-09-11",
-      "prob_up": 0.5365,
-      "direction": "up",
-      "actual_up": false,
-      "correct": false,
-      "in_range": true,
-      "realized_ret": -0.0029
-    },
     {
       "date": "2026-09-14",
       "prob_up": 0.5365,
@@ -567,11 +558,20 @@
       "actual_up": false,
       "correct": false,
       "in_range": true,
-      "realized_ret": -0.0079
+      "realized_ret": -0.0067
+    },
+    {
+      "date": "2026-12-07",
+      "prob_up": 0.5541,
+      "direction": "up",
+      "actual_up": true,
+      "correct": true,
+      "in_range": true,
+      "realized_ret": 0.0032
     }
   ],
   "symbol": "^DJI",
   "key": "dowjones",
   "horizon_days": 1,
-  "generated_at": "2026-12-07T20:03:41.351074+00:00"
+  "generated_at": "2026-12-08T18:57:38.416342+00:00"
 }
