@@ -1,86 +1,53 @@
 {
-  "updated_at": "2026-12-11T23:58:35.398269+00:00",
+  "updated_at": "2026-12-15T02:28:40.274788+00:00",
   "period": [
-    "2016-02-12",
-    "2026-12-10"
+    "2016-02-16",
+    "2026-12-11"
   ],
   "overall": {
-    "n": 10889,
-    "hit_rate": 0.5389,
-    "baseline": 0.5461,
-    "coverage": 0.7248
+    "n": 10884,
+    "hit_rate": 0.5369,
+    "baseline": 0.5459,
+    "coverage": 0.7264
   },
   "per_index": [
     {
       "key": "ftse",
       "label": "FTSE 100",
-      "n": 2732,
-      "hit_rate": 0.5351,
-      "baseline": 0.5359,
-      "coverage": 0.7555
+      "n": 2730,
+      "hit_rate": 0.5278,
+      "baseline": 0.5355,
+      "coverage": 0.7593
     },
     {
       "key": "sp500",
       "label": "S&P 500",
-      "n": 2719,
-      "hit_rate": 0.5388,
-      "baseline": 0.5451,
-      "coverage": 0.7175
+      "n": 2718,
+      "hit_rate": 0.5423,
+      "baseline": 0.5449,
+      "coverage": 0.7174
     },
     {
       "key": "nasdaq",
       "label": "NASDAQ",
-      "n": 2719,
-      "hit_rate": 0.5498,
-      "baseline": 0.559,
-      "coverage": 0.7087
+      "n": 2718,
+      "hit_rate": 0.5453,
+      "baseline": 0.5589,
+      "coverage": 0.7093
     },
     {
       "key": "dowjones",
       "label": "Dow Jones",
-      "n": 2719,
-      "hit_rate": 0.5318,
-      "baseline": 0.5443,
-      "coverage": 0.7172
+      "n": 2718,
+      "hit_rate": 0.5324,
+      "baseline": 0.5442,
+      "coverage": 0.7193
     }
   ],
   "recent": [
     {
       "date": "2026-12-03",
-      "prob_up": 0.5154,
-      "direction": "up",
-      "actual_up": true,
-      "correct": true,
-      "in_range": true,
-      "realized_ret": 0.0046,
-      "key": "ftse",
-      "label": "FTSE 100"
-    },
-    {
-      "date": "2026-12-03",
-      "prob_up": 0.5575,
-      "direction": "up",
-      "actual_up": false,
-      "correct": false,
-      "in_range": true,
-      "realized_ret": -0.0147,
-      "key": "sp500",
-      "label": "S&P 500"
-    },
-    {
-      "date": "2026-12-03",
-      "prob_up": 0.5602,
-      "direction": "up",
-      "actual_up": false,
-      "correct": false,
-      "in_range": true,
-      "realized_ret": -0.0237,
-      "key": "nasdaq",
-      "label": "NASDAQ"
-    },
-    {
-      "date": "2026-12-03",
-      "prob_up": 0.6027,
+      "prob_up": 0.558,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -91,7 +58,7 @@
     },
     {
       "date": "2026-12-04",
-      "prob_up": 0.5212,
+      "prob_up": 0.54,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -102,7 +69,7 @@
     },
     {
       "date": "2026-12-04",
-      "prob_up": 0.5524,
+      "prob_up": 0.5464,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -113,7 +80,7 @@
     },
     {
       "date": "2026-12-04",
-      "prob_up": 0.5626,
+      "prob_up": 0.5584,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -124,7 +91,7 @@
     },
     {
       "date": "2026-12-04",
-      "prob_up": 0.5442,
+      "prob_up": 0.5477,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -135,7 +102,7 @@
     },
     {
       "date": "2026-12-07",
-      "prob_up": 0.5212,
+      "prob_up": 0.5326,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -146,7 +113,7 @@
     },
     {
       "date": "2026-12-07",
-      "prob_up": 0.5784,
+      "prob_up": 0.5693,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -157,7 +124,7 @@
     },
     {
       "date": "2026-12-07",
-      "prob_up": 0.5483,
+      "prob_up": 0.5261,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -168,7 +135,7 @@
     },
     {
       "date": "2026-12-07",
-      "prob_up": 0.5442,
+      "prob_up": 0.5477,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -179,7 +146,7 @@
     },
     {
       "date": "2026-12-08",
-      "prob_up": 0.5245,
+      "prob_up": 0.5326,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -190,7 +157,7 @@
     },
     {
       "date": "2026-12-08",
-      "prob_up": 0.546,
+      "prob_up": 0.5489,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -201,7 +168,7 @@
     },
     {
       "date": "2026-12-08",
-      "prob_up": 0.5632,
+      "prob_up": 0.52,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -212,7 +179,7 @@
     },
     {
       "date": "2026-12-08",
-      "prob_up": 0.5397,
+      "prob_up": 0.5477,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -223,7 +190,7 @@
     },
     {
       "date": "2026-12-09",
-      "prob_up": 0.5321,
+      "prob_up": 0.5369,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -234,7 +201,7 @@
     },
     {
       "date": "2026-12-09",
-      "prob_up": 0.546,
+      "prob_up": 0.5464,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -245,7 +212,7 @@
     },
     {
       "date": "2026-12-09",
-      "prob_up": 0.5594,
+      "prob_up": 0.5434,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -256,7 +223,7 @@
     },
     {
       "date": "2026-12-09",
-      "prob_up": 0.5415,
+      "prob_up": 0.5477,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -267,7 +234,7 @@
     },
     {
       "date": "2026-12-10",
-      "prob_up": 0.5298,
+      "prob_up": 0.534,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -278,7 +245,7 @@
     },
     {
       "date": "2026-12-10",
-      "prob_up": 0.5519,
+      "prob_up": 0.5442,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -289,7 +256,7 @@
     },
     {
       "date": "2026-12-10",
-      "prob_up": 0.5645,
+      "prob_up": 0.5791,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -300,12 +267,45 @@
     },
     {
       "date": "2026-12-10",
-      "prob_up": 0.5993,
+      "prob_up": 0.5526,
       "direction": "up",
       "actual_up": false,
       "correct": false,
       "in_range": true,
       "realized_ret": -0.0031,
+      "key": "dowjones",
+      "label": "Dow Jones"
+    },
+    {
+      "date": "2026-12-11",
+      "prob_up": 0.5395,
+      "direction": "up",
+      "actual_up": false,
+      "correct": false,
+      "in_range": true,
+      "realized_ret": -0.0115,
+      "key": "sp500",
+      "label": "S&P 500"
+    },
+    {
+      "date": "2026-12-11",
+      "prob_up": 0.5434,
+      "direction": "up",
+      "actual_up": false,
+      "correct": false,
+      "in_range": true,
+      "realized_ret": -0.0118,
+      "key": "nasdaq",
+      "label": "NASDAQ"
+    },
+    {
+      "date": "2026-12-11",
+      "prob_up": 0.5355,
+      "direction": "up",
+      "actual_up": false,
+      "correct": false,
+      "in_range": true,
+      "realized_ret": -0.0101,
       "key": "dowjones",
       "label": "Dow Jones"
     }
