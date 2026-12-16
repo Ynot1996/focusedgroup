@@ -1,46 +1,37 @@
 {
   "n_predictions": 2730,
   "oos_period": [
-    "2016-02-16",
-    "2026-12-10"
+    "2016-02-17",
+    "2026-12-11"
   ],
   "direction": {
-    "accuracy": 0.5278,
+    "accuracy": 0.5275,
     "served_model": "gbdt",
     "model_comparison": {
-      "gbdt": 0.5278,
+      "gbdt": 0.5275,
       "logistic": 0.5158,
-      "extratrees": 0.5297,
-      "ensemble": 0.5297
+      "extratrees": 0.5282,
+      "ensemble": 0.5322
     },
-    "baseline_always_up": 0.5355,
+    "baseline_always_up": 0.5352,
     "baseline_persistence": 0.4956,
-    "auc": 0.5164,
-    "brier": 0.2492
+    "auc": 0.5265,
+    "brier": 0.2484
   },
   "strategy_1d": {
-    "model_total_return": 0.545,
-    "buy_hold_total_return": 0.83,
-    "model_sharpe": 0.359,
-    "buy_hold_sharpe": 0.452
+    "model_total_return": 0.9124,
+    "buy_hold_total_return": 0.7735,
+    "model_sharpe": 0.5,
+    "buy_hold_sharpe": 0.432
   },
   "range": {
     "target_coverage": 0.8,
-    "actual_coverage": 0.7593
+    "actual_coverage": 0.7582
   },
   "recent_calls": [
     {
-      "date": "2026-09-18",
-      "prob_up": 0.5171,
-      "direction": "up",
-      "actual_up": true,
-      "correct": true,
-      "in_range": true,
-      "realized_ret": 0.0075
-    },
-    {
       "date": "2026-09-21",
-      "prob_up": 0.5591,
+      "prob_up": 0.549,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -49,7 +40,7 @@
     },
     {
       "date": "2026-09-22",
-      "prob_up": 0.5591,
+      "prob_up": 0.549,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -58,7 +49,7 @@
     },
     {
       "date": "2026-09-23",
-      "prob_up": 0.552,
+      "prob_up": 0.5403,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -67,7 +58,7 @@
     },
     {
       "date": "2026-09-24",
-      "prob_up": 0.5318,
+      "prob_up": 0.5332,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -76,7 +67,7 @@
     },
     {
       "date": "2026-09-25",
-      "prob_up": 0.5201,
+      "prob_up": 0.5332,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -85,7 +76,7 @@
     },
     {
       "date": "2026-09-28",
-      "prob_up": 0.5591,
+      "prob_up": 0.5523,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -94,7 +85,7 @@
     },
     {
       "date": "2026-09-29",
-      "prob_up": 0.5561,
+      "prob_up": 0.5489,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -103,7 +94,7 @@
     },
     {
       "date": "2026-09-30",
-      "prob_up": 0.5318,
+      "prob_up": 0.5391,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -112,7 +103,7 @@
     },
     {
       "date": "2026-10-01",
-      "prob_up": 0.5332,
+      "prob_up": 0.5297,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -121,7 +112,7 @@
     },
     {
       "date": "2026-10-02",
-      "prob_up": 0.5206,
+      "prob_up": 0.5333,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -130,7 +121,7 @@
     },
     {
       "date": "2026-10-05",
-      "prob_up": 0.5438,
+      "prob_up": 0.5259,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -139,16 +130,16 @@
     },
     {
       "date": "2026-10-06",
-      "prob_up": 0.528,
+      "prob_up": 0.5259,
       "direction": "up",
       "actual_up": false,
       "correct": false,
-      "in_range": true,
+      "in_range": false,
       "realized_ret": -0.0079
     },
     {
       "date": "2026-10-07",
-      "prob_up": 0.525,
+      "prob_up": 0.5325,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -157,7 +148,7 @@
     },
     {
       "date": "2026-10-08",
-      "prob_up": 0.528,
+      "prob_up": 0.5333,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -166,7 +157,7 @@
     },
     {
       "date": "2026-10-09",
-      "prob_up": 0.5201,
+      "prob_up": 0.5332,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -175,7 +166,7 @@
     },
     {
       "date": "2026-10-12",
-      "prob_up": 0.5591,
+      "prob_up": 0.549,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -184,7 +175,7 @@
     },
     {
       "date": "2026-10-13",
-      "prob_up": 0.5591,
+      "prob_up": 0.549,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -193,7 +184,7 @@
     },
     {
       "date": "2026-10-14",
-      "prob_up": 0.5441,
+      "prob_up": 0.5403,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -202,7 +193,7 @@
     },
     {
       "date": "2026-10-15",
-      "prob_up": 0.5277,
+      "prob_up": 0.5283,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -211,7 +202,7 @@
     },
     {
       "date": "2026-10-16",
-      "prob_up": 0.5157,
+      "prob_up": 0.5283,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -220,7 +211,7 @@
     },
     {
       "date": "2026-10-19",
-      "prob_up": 0.5461,
+      "prob_up": 0.5375,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -229,7 +220,7 @@
     },
     {
       "date": "2026-10-20",
-      "prob_up": 0.5497,
+      "prob_up": 0.5375,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -238,7 +229,7 @@
     },
     {
       "date": "2026-10-21",
-      "prob_up": 0.5376,
+      "prob_up": 0.5375,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -247,7 +238,7 @@
     },
     {
       "date": "2026-10-22",
-      "prob_up": 0.5388,
+      "prob_up": 0.5405,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -256,16 +247,16 @@
     },
     {
       "date": "2026-10-23",
-      "prob_up": 0.5269,
+      "prob_up": 0.5405,
       "direction": "up",
       "actual_up": true,
       "correct": true,
-      "in_range": false,
+      "in_range": true,
       "realized_ret": 0.0072
     },
     {
       "date": "2026-10-26",
-      "prob_up": 0.531,
+      "prob_up": 0.535,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -274,7 +265,7 @@
     },
     {
       "date": "2026-10-27",
-      "prob_up": 0.5461,
+      "prob_up": 0.5289,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -283,7 +274,7 @@
     },
     {
       "date": "2026-10-28",
-      "prob_up": 0.5388,
+      "prob_up": 0.5429,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -292,7 +283,7 @@
     },
     {
       "date": "2026-10-29",
-      "prob_up": 0.5277,
+      "prob_up": 0.5326,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -301,7 +292,7 @@
     },
     {
       "date": "2026-10-30",
-      "prob_up": 0.5024,
+      "prob_up": 0.5014,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -310,7 +301,7 @@
     },
     {
       "date": "2026-11-02",
-      "prob_up": 0.5024,
+      "prob_up": 0.5014,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -319,7 +310,7 @@
     },
     {
       "date": "2026-11-03",
-      "prob_up": 0.531,
+      "prob_up": 0.5429,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -328,7 +319,7 @@
     },
     {
       "date": "2026-11-04",
-      "prob_up": 0.5419,
+      "prob_up": 0.535,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -337,7 +328,7 @@
     },
     {
       "date": "2026-11-05",
-      "prob_up": 0.5307,
+      "prob_up": 0.5326,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -346,7 +337,7 @@
     },
     {
       "date": "2026-11-06",
-      "prob_up": 0.5347,
+      "prob_up": 0.5405,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -355,7 +346,7 @@
     },
     {
       "date": "2026-11-09",
-      "prob_up": 0.5461,
+      "prob_up": 0.5375,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -364,16 +355,16 @@
     },
     {
       "date": "2026-11-10",
-      "prob_up": 0.5461,
+      "prob_up": 0.535,
       "direction": "up",
       "actual_up": true,
       "correct": true,
-      "in_range": false,
+      "in_range": true,
       "realized_ret": 0.0078
     },
     {
       "date": "2026-11-11",
-      "prob_up": 0.5441,
+      "prob_up": 0.535,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -382,7 +373,7 @@
     },
     {
       "date": "2026-11-12",
-      "prob_up": 0.5247,
+      "prob_up": 0.5326,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -391,7 +382,7 @@
     },
     {
       "date": "2026-11-13",
-      "prob_up": 0.54,
+      "prob_up": 0.5379,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -400,7 +391,7 @@
     },
     {
       "date": "2026-11-16",
-      "prob_up": 0.55,
+      "prob_up": 0.5379,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -409,7 +400,7 @@
     },
     {
       "date": "2026-11-17",
-      "prob_up": 0.5533,
+      "prob_up": 0.5441,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -418,7 +409,7 @@
     },
     {
       "date": "2026-11-18",
-      "prob_up": 0.5334,
+      "prob_up": 0.5331,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -427,7 +418,7 @@
     },
     {
       "date": "2026-11-19",
-      "prob_up": 0.5433,
+      "prob_up": 0.5331,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -436,7 +427,7 @@
     },
     {
       "date": "2026-11-20",
-      "prob_up": 0.5393,
+      "prob_up": 0.5331,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -445,7 +436,7 @@
     },
     {
       "date": "2026-11-23",
-      "prob_up": 0.55,
+      "prob_up": 0.5381,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -454,7 +445,7 @@
     },
     {
       "date": "2026-11-24",
-      "prob_up": 0.55,
+      "prob_up": 0.5381,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -463,7 +454,7 @@
     },
     {
       "date": "2026-11-25",
-      "prob_up": 0.5454,
+      "prob_up": 0.5441,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -472,7 +463,7 @@
     },
     {
       "date": "2026-11-26",
-      "prob_up": 0.5247,
+      "prob_up": 0.5374,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -481,7 +472,7 @@
     },
     {
       "date": "2026-11-27",
-      "prob_up": 0.54,
+      "prob_up": 0.5374,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -490,16 +481,16 @@
     },
     {
       "date": "2026-11-30",
-      "prob_up": 0.55,
+      "prob_up": 0.5374,
       "direction": "up",
       "actual_up": true,
       "correct": true,
-      "in_range": false,
+      "in_range": true,
       "realized_ret": 0.0084
     },
     {
       "date": "2026-12-01",
-      "prob_up": 0.55,
+      "prob_up": 0.5374,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -508,7 +499,7 @@
     },
     {
       "date": "2026-12-02",
-      "prob_up": 0.5301,
+      "prob_up": 0.5197,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -517,7 +508,7 @@
     },
     {
       "date": "2026-12-03",
-      "prob_up": 0.54,
+      "prob_up": 0.5246,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -526,7 +517,7 @@
     },
     {
       "date": "2026-12-04",
-      "prob_up": 0.54,
+      "prob_up": 0.5197,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -535,7 +526,7 @@
     },
     {
       "date": "2026-12-07",
-      "prob_up": 0.5326,
+      "prob_up": 0.5246,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -544,7 +535,7 @@
     },
     {
       "date": "2026-12-08",
-      "prob_up": 0.5326,
+      "prob_up": 0.5197,
       "direction": "up",
       "actual_up": true,
       "correct": true,
@@ -553,7 +544,7 @@
     },
     {
       "date": "2026-12-09",
-      "prob_up": 0.5369,
+      "prob_up": 0.5332,
       "direction": "up",
       "actual_up": false,
       "correct": false,
@@ -562,16 +553,25 @@
     },
     {
       "date": "2026-12-10",
-      "prob_up": 0.534,
+      "prob_up": 0.5261,
       "direction": "up",
       "actual_up": false,
       "correct": false,
       "in_range": true,
       "realized_ret": -0.0079
+    },
+    {
+      "date": "2026-12-11",
+      "prob_up": 0.5441,
+      "direction": "up",
+      "actual_up": false,
+      "correct": false,
+      "in_range": true,
+      "realized_ret": -0.0031
     }
   ],
   "symbol": "^FTSE",
   "key": "ftse",
   "horizon_days": 1,
-  "generated_at": "2026-12-15T02:28:39.856385+00:00"
+  "generated_at": "2026-12-16T02:38:16.475510+00:00"
 }
