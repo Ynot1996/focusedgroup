@@ -1,43 +1,34 @@
 {
-  "n_predictions": 2718,
+  "n_predictions": 2719,
   "oos_period": [
     "2016-02-24",
-    "2026-12-14"
+    "2026-12-15"
   ],
   "direction": {
-    "accuracy": 0.557,
+    "accuracy": 0.5572,
     "served_model": "gbdt",
     "model_comparison": {
-      "gbdt": 0.557,
-      "logistic": 0.5442,
-      "extratrees": 0.5567,
-      "ensemble": 0.5589
+      "gbdt": 0.5572,
+      "logistic": 0.5443,
+      "extratrees": 0.5568,
+      "ensemble": 0.559
     },
-    "baseline_always_up": 0.5585,
-    "baseline_persistence": 0.4956,
-    "auc": 0.5075,
+    "baseline_always_up": 0.5587,
+    "baseline_persistence": 0.4954,
+    "auc": 0.5076,
     "brier": 0.2467
   },
   "strategy_1d": {
-    "model_total_return": 4.4957,
-    "buy_hold_total_return": 4.0866,
-    "model_sharpe": 0.844,
-    "buy_hold_sharpe": 0.797
+    "model_total_return": 4.5284,
+    "buy_hold_total_return": 4.1168,
+    "model_sharpe": 0.846,
+    "buy_hold_sharpe": 0.799
   },
   "range": {
     "target_coverage": 0.8,
-    "actual_coverage": 0.7138
+    "actual_coverage": 0.7139
   },
   "recent_calls": [
-    {
-      "date": "2026-09-21",
-      "prob_up": 0.5578,
-      "direction": "up",
-      "actual_up": true,
-      "correct": true,
-      "in_range": true,
-      "realized_ret": 0.0045
-    },
     {
       "date": "2026-09-22",
       "prob_up": 0.5431,
@@ -568,10 +559,19 @@
       "correct": false,
       "in_range": true,
       "realized_ret": -0.0087
+    },
+    {
+      "date": "2026-12-15",
+      "prob_up": 0.5681,
+      "direction": "up",
+      "actual_up": true,
+      "correct": true,
+      "in_range": true,
+      "realized_ret": 0.0059
     }
   ],
   "symbol": "^IXIC",
   "key": "nasdaq",
   "horizon_days": 1,
-  "generated_at": "2026-12-16T02:36:16.098860+00:00"
+  "generated_at": "2026-12-16T17:35:57.267308+00:00"
 }

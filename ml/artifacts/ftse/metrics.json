@@ -1,52 +1,34 @@
 {
-  "n_predictions": 2730,
+  "n_predictions": 2732,
   "oos_period": [
     "2016-02-17",
-    "2026-12-11"
+    "2026-12-15"
   ],
   "direction": {
-    "accuracy": 0.5275,
+    "accuracy": 0.5271,
     "served_model": "gbdt",
     "model_comparison": {
-      "gbdt": 0.5275,
-      "logistic": 0.5158,
-      "extratrees": 0.5282,
-      "ensemble": 0.5322
+      "gbdt": 0.5271,
+      "logistic": 0.5154,
+      "extratrees": 0.5278,
+      "ensemble": 0.5318
     },
-    "baseline_always_up": 0.5352,
-    "baseline_persistence": 0.4956,
-    "auc": 0.5265,
+    "baseline_always_up": 0.5348,
+    "baseline_persistence": 0.496,
+    "auc": 0.5262,
     "brier": 0.2484
   },
   "strategy_1d": {
-    "model_total_return": 0.9124,
-    "buy_hold_total_return": 0.7735,
-    "model_sharpe": 0.5,
-    "buy_hold_sharpe": 0.432
+    "model_total_return": 0.866,
+    "buy_hold_total_return": 0.7305,
+    "model_sharpe": 0.484,
+    "buy_hold_sharpe": 0.417
   },
   "range": {
     "target_coverage": 0.8,
-    "actual_coverage": 0.7582
+    "actual_coverage": 0.7581
   },
   "recent_calls": [
-    {
-      "date": "2026-09-21",
-      "prob_up": 0.549,
-      "direction": "up",
-      "actual_up": false,
-      "correct": false,
-      "in_range": true,
-      "realized_ret": -0.0029
-    },
-    {
-      "date": "2026-09-22",
-      "prob_up": 0.549,
-      "direction": "up",
-      "actual_up": false,
-      "correct": false,
-      "in_range": true,
-      "realized_ret": -0.0003
-    },
     {
       "date": "2026-09-23",
       "prob_up": 0.5403,
@@ -568,10 +550,28 @@
       "correct": false,
       "in_range": true,
       "realized_ret": -0.0031
+    },
+    {
+      "date": "2026-12-14",
+      "prob_up": 0.5424,
+      "direction": "up",
+      "actual_up": false,
+      "correct": false,
+      "in_range": false,
+      "realized_ret": -0.0142
+    },
+    {
+      "date": "2026-12-15",
+      "prob_up": 0.5356,
+      "direction": "up",
+      "actual_up": false,
+      "correct": false,
+      "in_range": true,
+      "realized_ret": -0.0102
     }
   ],
   "symbol": "^FTSE",
   "key": "ftse",
   "horizon_days": 1,
-  "generated_at": "2026-12-16T02:38:16.475510+00:00"
+  "generated_at": "2026-12-16T17:38:54.941635+00:00"
 }
