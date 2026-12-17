@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-16T17:39:03.210024+00:00",
+  "generated_at": "2026-12-17T13:47:26.874613+00:00",
   "as_of": "2026-12-16",
   "items": [
     {
       "ticker": "AAPL",
       "name": "Apple",
       "as_of": "2026-12-16",
-      "last_close": 324.85,
-      "prob_up": 0.5423,
+      "last_close": 326.57,
+      "prob_up": 0.5361,
       "direction": "up",
-      "confidence": 0.0847,
-      "range_low": 319.23,
-      "range_high": 330.35,
-      "holdout_accuracy": 0.5396,
+      "confidence": 0.0721,
+      "range_low": 320.09,
+      "range_high": 333.47,
+      "holdout_accuracy": 0.5447,
       "spark": [
         343.99,
         348.22,
@@ -53,19 +53,19 @@
         338.65,
         332.67,
         327.68,
-        324.85
+        326.57
       ]
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
       "as_of": "2026-12-16",
-      "last_close": 119.89,
-      "prob_up": 0.5287,
+      "last_close": 123.28,
+      "prob_up": 0.5445,
       "direction": "up",
-      "confidence": 0.0573,
-      "range_low": 114.91,
-      "range_high": 125.17,
+      "confidence": 0.089,
+      "range_low": 117.3,
+      "range_high": 128.02,
       "holdout_accuracy": 0.5211,
       "spark": [
         221.97,
@@ -107,20 +107,20 @@
         127.53,
         123.62,
         119.22,
-        119.89
+        123.28
       ]
     },
     {
       "ticker": "TSLA",
       "name": "Tesla",
       "as_of": "2026-12-16",
-      "last_close": 361.56,
-      "prob_up": 0.507,
+      "last_close": 363.56,
+      "prob_up": 0.5049,
       "direction": "up",
-      "confidence": 0.0141,
-      "range_low": 348.17,
-      "range_high": 378.15,
-      "holdout_accuracy": 0.4857,
+      "confidence": 0.0099,
+      "range_low": 349.54,
+      "range_high": 381.87,
+      "holdout_accuracy": 0.4958,
       "spark": [
         386.47,
         374.58,
@@ -161,20 +161,20 @@
         349.17,
         362.57,
         366.18,
-        361.56
+        363.56
       ]
     },
     {
       "ticker": "MSFT",
       "name": "Microsoft",
       "as_of": "2026-12-16",
-      "last_close": 424.1,
-      "prob_up": 0.5641,
+      "last_close": 422.29,
+      "prob_up": 0.539,
       "direction": "up",
-      "confidence": 0.1282,
-      "range_low": 417.19,
-      "range_high": 437.27,
-      "holdout_accuracy": 0.5329,
+      "confidence": 0.0779,
+      "range_low": 415.83,
+      "range_high": 434.33,
+      "holdout_accuracy": 0.5143,
       "spark": [
         532.95,
         521.08,
@@ -215,20 +215,20 @@
         439.91,
         428.19,
         422.28,
-        424.1
+        422.29
       ]
     },
     {
       "ticker": "AMZN",
       "name": "Amazon",
       "as_of": "2026-12-16",
-      "last_close": 248.63,
-      "prob_up": 0.5585,
+      "last_close": 250.29,
+      "prob_up": 0.5146,
       "direction": "up",
-      "confidence": 0.1169,
-      "range_low": 243.12,
-      "range_high": 254.95,
-      "holdout_accuracy": 0.5076,
+      "confidence": 0.0291,
+      "range_low": 244.82,
+      "range_high": 255.81,
+      "holdout_accuracy": 0.5126,
       "spark": [
         262.37,
         250.38,
@@ -269,20 +269,20 @@
         252.39,
         253.28,
         250.87,
-        248.63
+        250.29
       ]
     },
     {
       "ticker": "GOOGL",
       "name": "Alphabet",
       "as_of": "2026-12-16",
-      "last_close": 262.73,
-      "prob_up": 0.5303,
+      "last_close": 266.0,
+      "prob_up": 0.5267,
       "direction": "up",
-      "confidence": 0.0607,
-      "range_low": 256.35,
-      "range_high": 270.34,
-      "holdout_accuracy": 0.5295,
+      "confidence": 0.0533,
+      "range_low": 259.15,
+      "range_high": 272.0,
+      "holdout_accuracy": 0.5194,
       "spark": [
         334.76,
         324.22,
@@ -323,20 +323,20 @@
         268.85,
         266.59,
         262.57,
-        262.73
+        266.0
       ]
     },
     {
       "ticker": "META",
       "name": "Meta",
       "as_of": "2026-12-16",
-      "last_close": 666.7,
-      "prob_up": 0.509,
+      "last_close": 677.91,
+      "prob_up": 0.5141,
       "direction": "up",
-      "confidence": 0.0179,
-      "range_low": 650.81,
-      "range_high": 685.72,
-      "holdout_accuracy": 0.5118,
+      "confidence": 0.0283,
+      "range_low": 661.5,
+      "range_high": 693.36,
+      "holdout_accuracy": 0.4949,
       "spark": [
         697.52,
         648.85,
@@ -377,20 +377,20 @@
         687.34,
         659.14,
         657.72,
-        666.7
+        677.91
       ]
     },
     {
       "ticker": "AMD",
       "name": "AMD",
       "as_of": "2026-12-16",
-      "last_close": 437.1,
-      "prob_up": 0.5263,
+      "last_close": 454.45,
+      "prob_up": 0.542,
       "direction": "up",
-      "confidence": 0.0526,
-      "range_low": 420.62,
-      "range_high": 453.35,
-      "holdout_accuracy": 0.5008,
+      "confidence": 0.084,
+      "range_low": 424.37,
+      "range_high": 470.47,
+      "holdout_accuracy": 0.543,
       "spark": [
         552.72,
         507.93,
@@ -431,7 +431,7 @@
         420.28,
         408.5,
         415.79,
-        437.1
+        454.45
       ]
     }
   ]
