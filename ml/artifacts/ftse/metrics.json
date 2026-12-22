@@ -1,43 +1,34 @@
 {
-  "n_predictions": 2731,
+  "n_predictions": 2732,
   "oos_period": [
     "2016-02-23",
-    "2026-12-18"
+    "2026-12-21"
   ],
   "direction": {
-    "accuracy": 0.5335,
+    "accuracy": 0.5337,
     "served_model": "gbdt",
     "model_comparison": {
-      "gbdt": 0.5335,
-      "logistic": 0.5178,
-      "extratrees": 0.5295,
-      "ensemble": 0.5287
+      "gbdt": 0.5337,
+      "logistic": 0.5179,
+      "extratrees": 0.5296,
+      "ensemble": 0.5289
     },
-    "baseline_always_up": 0.5357,
-    "baseline_persistence": 0.4965,
-    "auc": 0.5152,
+    "baseline_always_up": 0.5359,
+    "baseline_persistence": 0.4967,
+    "auc": 0.5153,
     "brier": 0.249
   },
   "strategy_1d": {
-    "model_total_return": 1.2464,
-    "buy_hold_total_return": 0.7881,
-    "model_sharpe": 0.604,
-    "buy_hold_sharpe": 0.437
+    "model_total_return": 1.2575,
+    "buy_hold_total_return": 0.7969,
+    "model_sharpe": 0.607,
+    "buy_hold_sharpe": 0.44
   },
   "range": {
     "target_coverage": 0.8,
-    "actual_coverage": 0.7536
+    "actual_coverage": 0.7537
   },
   "recent_calls": [
-    {
-      "date": "2026-09-28",
-      "prob_up": 0.5474,
-      "direction": "up",
-      "actual_up": false,
-      "correct": false,
-      "in_range": true,
-      "realized_ret": -0.0045
-    },
     {
       "date": "2026-09-29",
       "prob_up": 0.5438,
@@ -567,11 +558,20 @@
       "actual_up": true,
       "correct": true,
       "in_range": true,
-      "realized_ret": 0.0037
+      "realized_ret": 0.0064
+    },
+    {
+      "date": "2026-12-21",
+      "prob_up": 0.5406,
+      "direction": "up",
+      "actual_up": true,
+      "correct": true,
+      "in_range": true,
+      "realized_ret": 0.0022
     }
   ],
   "symbol": "^FTSE",
   "key": "ftse",
   "horizon_days": 1,
-  "generated_at": "2026-12-21T16:06:06.208570+00:00"
+  "generated_at": "2026-12-22T14:38:42.286246+00:00"
 }

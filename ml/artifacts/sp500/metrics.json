@@ -19,10 +19,10 @@
     "brier": 0.2507
   },
   "strategy_1d": {
-    "model_total_return": 1.809,
-    "buy_hold_total_return": 2.7191,
+    "model_total_return": 1.8057,
+    "buy_hold_total_return": 2.7148,
     "model_sharpe": 0.641,
-    "buy_hold_sharpe": 0.771
+    "buy_hold_sharpe": 0.77
   },
   "range": {
     "target_coverage": 0.8,
@@ -567,11 +567,11 @@
       "actual_up": true,
       "correct": true,
       "in_range": true,
-      "realized_ret": 0.0077
+      "realized_ret": 0.0066
     }
   ],
   "symbol": "^GSPC",
   "key": "sp500",
   "horizon_days": 1,
-  "generated_at": "2026-12-21T15:57:27.185398+00:00"
+  "generated_at": "2026-12-22T14:29:51.914291+00:00"
 }
