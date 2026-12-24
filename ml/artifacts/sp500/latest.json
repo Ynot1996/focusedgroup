@@ -1,15 +1,15 @@
 {
   "symbol": "^GSPC",
   "key": "sp500",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-23",
   "horizon_days": 1,
-  "last_close": 7349.16,
-  "prob_up": 0.5403,
-  "direction": "up",
-  "confidence": 0.0806,
-  "range_low": 7277.02,
-  "range_high": 7442.41,
+  "last_close": 7378.44,
+  "prob_up": 0.4511,
+  "direction": "down",
+  "confidence": 0.0979,
+  "range_low": 7296.52,
+  "range_high": 7471.51,
   "range_coverage": 0.8,
-  "backtest_accuracy": 0.5283,
-  "generated_at": "2026-12-23T14:12:02.955295+00:00"
+  "backtest_accuracy": 0.5289,
+  "generated_at": "2026-12-24T14:13:17.958891+00:00"
 }

@@ -1,15 +1,15 @@
 {
   "symbol": "^FTSE",
   "key": "ftse",
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "horizon_days": 1,
-  "last_close": 10904.17,
-  "prob_up": 0.5385,
+  "last_close": 10946.32,
+  "prob_up": 0.5269,
   "direction": "up",
-  "confidence": 0.0769,
-  "range_low": 10781.53,
-  "range_high": 10966.89,
+  "confidence": 0.0538,
+  "range_low": 10852.31,
+  "range_high": 11046.98,
   "range_coverage": 0.8,
-  "backtest_accuracy": 0.5337,
-  "generated_at": "2026-12-23T14:20:34.808389+00:00"
+  "backtest_accuracy": 0.534,
+  "generated_at": "2026-12-24T14:18:37.209592+00:00"
 }
