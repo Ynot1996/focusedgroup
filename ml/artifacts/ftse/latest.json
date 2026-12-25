@@ -3,13 +3,13 @@
   "key": "ftse",
   "as_of": "2026-12-24",
   "horizon_days": 1,
-  "last_close": 10946.32,
-  "prob_up": 0.5269,
+  "last_close": 10938.0,
+  "prob_up": 0.5258,
   "direction": "up",
-  "confidence": 0.0538,
-  "range_low": 10852.31,
-  "range_high": 11046.98,
+  "confidence": 0.0516,
+  "range_low": 10853.91,
+  "range_high": 11040.02,
   "range_coverage": 0.8,
-  "backtest_accuracy": 0.534,
-  "generated_at": "2026-12-24T14:18:37.209592+00:00"
+  "backtest_accuracy": 0.5342,
+  "generated_at": "2026-12-25T14:13:49.675809+00:00"
 }
