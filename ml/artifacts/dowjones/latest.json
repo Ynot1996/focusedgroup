@@ -1,15 +1,15 @@
 {
   "symbol": "^DJI",
   "key": "dowjones",
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "horizon_days": 1,
-  "last_close": 50461.06,
-  "prob_up": 0.4707,
-  "direction": "down",
-  "confidence": 0.0586,
-  "range_low": 50133.92,
-  "range_high": 50972.93,
+  "last_close": 49660.68,
+  "prob_up": 0.5735,
+  "direction": "up",
+  "confidence": 0.1469,
+  "range_low": 49099.9,
+  "range_high": 50322.99,
   "range_coverage": 0.8,
-  "backtest_accuracy": 0.5393,
-  "generated_at": "2026-12-30T14:39:38.506138+00:00"
+  "backtest_accuracy": 0.5349,
+  "generated_at": "2026-12-31T14:50:53.204714+00:00"
 }
