@@ -3,13 +3,13 @@
   "key": "dowjones",
   "as_of": "2026-12-31",
   "horizon_days": 1,
-  "last_close": 49660.68,
-  "prob_up": 0.5735,
+  "last_close": 49520.78,
+  "prob_up": 0.5289,
   "direction": "up",
-  "confidence": 0.1469,
-  "range_low": 49099.9,
-  "range_high": 50322.99,
+  "confidence": 0.0578,
+  "range_low": 48870.61,
+  "range_high": 50043.03,
   "range_coverage": 0.8,
-  "backtest_accuracy": 0.5349,
-  "generated_at": "2026-12-31T14:50:53.204714+00:00"
+  "backtest_accuracy": 0.5278,
+  "generated_at": "2027-01-01T15:16:40.556009+00:00"
 }

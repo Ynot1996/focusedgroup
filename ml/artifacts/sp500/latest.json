@@ -3,13 +3,13 @@
   "key": "sp500",
   "as_of": "2026-12-31",
   "horizon_days": 1,
-  "last_close": 7292.66,
-  "prob_up": 0.5354,
+  "last_close": 7265.61,
+  "prob_up": 0.5694,
   "direction": "up",
-  "confidence": 0.0707,
-  "range_low": 7218.38,
-  "range_high": 7400.71,
+  "confidence": 0.1387,
+  "range_low": 7169.21,
+  "range_high": 7376.21,
   "range_coverage": 0.8,
-  "backtest_accuracy": 0.5257,
-  "generated_at": "2026-12-31T14:48:55.768238+00:00"
+  "backtest_accuracy": 0.5322,
+  "generated_at": "2027-01-01T15:15:00.460693+00:00"
 }

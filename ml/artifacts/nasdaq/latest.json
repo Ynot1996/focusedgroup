@@ -3,13 +3,13 @@
   "key": "nasdaq",
   "as_of": "2026-12-31",
   "horizon_days": 1,
-  "last_close": 24564.11,
-  "prob_up": 0.5765,
+  "last_close": 24493.17,
+  "prob_up": 0.5594,
   "direction": "up",
-  "confidence": 0.153,
-  "range_low": 24298.88,
-  "range_high": 25008.06,
+  "confidence": 0.1188,
+  "range_low": 24082.41,
+  "range_high": 24920.43,
   "range_coverage": 0.8,
-  "backtest_accuracy": 0.5559,
-  "generated_at": "2026-12-31T14:52:49.514039+00:00"
+  "backtest_accuracy": 0.5583,
+  "generated_at": "2027-01-01T15:18:21.014189+00:00"
 }
